@@ -1,4 +1,4 @@
-![Uploading image.png…]()
+<img width="4032" height="729" alt="image" src="https://github.com/user-attachments/assets/80c33579-9a30-4c58-83fa-bd8708468ef8" />
 
 
 Profissional de Quality Assurance com experiência em projetos de sistemas corporativos, atuando na análise, planejamento, execução e validação de testes de software.
