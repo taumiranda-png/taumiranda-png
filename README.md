@@ -1,6 +1,10 @@
 <img width="4032" height="729" alt="image" src="https://github.com/user-attachments/assets/80c33579-9a30-4c58-83fa-bd8708468ef8" />
 
 
+# 👩‍💻 Tauane Miranda Garcia
+
+## QA Analyst | Quality Assurance | Functional Testing | Regression Testing | SAP | Telecom | IoT/M2M
+
 Profissional de Quality Assurance com experiência em projetos de sistemas corporativos, atuando na análise, planejamento, execução e validação de testes de software.
 
 Minha experiência envolve diferentes contextos de negócio, funcionalidades e processos, com foco na identificação de inconsistências, prevenção de falhas e garantia da qualidade das entregas.
@@ -39,26 +43,11 @@ Atuação em diferentes projetos e frentes de QA, incluindo:
 
 Os repositórios abaixo apresentam exemplos de cenários de testes, estratégias de validação, documentação funcional e práticas de qualidade desenvolvidas a partir da minha experiência profissional.
 
-### Projeto 01
-**Validação Funcional de Serviço VoLTE**
+### 🚀 Projeto 01 - Validação Funcional de Serviço VoLTE
 
 - Casos de teste funcionais
 - Plano de manutenção
 - Estratégia de validação
 - Documentação de testes
 
-### Projeto 02
-**Testes de Regressão em Migração SAP**
-
-- Planejamento de testes
-- Validação de integrações
-- Cenários de regressão
-- Evidências de homologação
-
-### Projeto 03
-**QA em Projetos de Migração IoT/M2M**
-
-- Análise de requisitos
-- Validação de regras de negócio
-- Testes de integração
-- Apoio à homolog
+### 🚀 Projeto 02 - Testes de Regressão em
