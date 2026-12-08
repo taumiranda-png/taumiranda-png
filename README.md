@@ -1,6 +1,5 @@
-# Olá! Eu sou a Tauane 👋
+![Uploading image.png…]()
 
-## QA Analyst | Functional Testing | Regression Testing | Quality Assurance
 
 Profissional de Quality Assurance com experiência em projetos de sistemas corporativos, atuando na análise, planejamento, execução e validação de testes de software.
 
